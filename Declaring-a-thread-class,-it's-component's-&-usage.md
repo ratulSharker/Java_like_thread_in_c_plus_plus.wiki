@@ -10,7 +10,8 @@ To begin with, java provide a built in Thread class which can be used to maintai
 ### In java
 Thread class can be used as following...
 
-`class ThreadExample extends Thread{
+```java 
+class ThreadExample extends Thread{
      
     public void run(){
         for(int i=0;i<10;i++){
@@ -26,7 +27,8 @@ Thread class can be used as following...
         System.out.println("main thread waiting complete");
 
     }
-}`
+}
+```
 
 save the code in file named **ThreadExample.java** then compile it using **javac ThreadExample.java** and run it using **java ThreadExample**. It will output the following
 
