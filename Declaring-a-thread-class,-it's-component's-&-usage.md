@@ -8,7 +8,7 @@ To begin with, java provide a built in Thread class which can be used to maintai
 .....{provide a link to the installation page}
 
 ### In java
-Thread class can be used as following...
+Thread class can be used as following:
 
 ```java 
 class ThreadExample extends Thread{
@@ -52,4 +52,44 @@ _on different thread 8_<br/>
 _on different thread 9_<br/>
 _main thread waiting complete_<br/>
 
+With the syntactic sugar of the C++ it's far cleaner code. There is an way to do the same thing as the Java Thread class do in C++. Especially it's in C. It's [Pthread](http://en.wikipedia.org/wiki/POSIX_Threads) which manages the concurrency issue in the C. Using this repo we will bring the same concurrency in the C++ and offering some cleaner code.
 
+An example of cleaner C++ is given following:
+``` C++
+#include <iostream>
+using namespace std;
+#include "Thread.h"
+
+class ThreadExample implements Thread{
+    public:
+
+    void run(){
+
+        for(int i=0;i<10;i++){
+            cout<<"on different thread "<<i<<endl;
+        }
+    }
+};
+
+int main(int argc, char* argv[]){
+ 
+    ThreadExample exampleObject;
+    exampleObject.start();
+    
+    exampleObject.wait();
+    cout<<"main thread waiting complete"<<endl;
+    
+    return 0;
+}
+```
+
+It will bring the same output as the java programme brought.
+
+### Note:
+Here is a new introduced C++ syntactic sugar *implements*. It actually a macro defined in the Thread.h {link it to the Thread.h} like following:
+
+```C++
+#define implements public:
+```
+
+It actually taking a subclass of the Thread {link it to the Thread.h} class. Thread class has an pure virtual method called *run()* which required to be implemented in order to extending the Thread class in this repository. The all other things are pretty much unchanged.
