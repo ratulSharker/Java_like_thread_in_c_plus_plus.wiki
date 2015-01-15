@@ -76,7 +76,7 @@ int main(int argc, char* argv[]){
     ThreadExample exampleObject;
     exampleObject.start();
     
-    exampleObject.wait();
+    exampleObject.join();
     cout<<"main thread waiting complete"<<endl;
     
     return 0;
