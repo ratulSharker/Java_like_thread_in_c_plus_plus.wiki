@@ -83,7 +83,7 @@ int main(int argc, char* argv[]){
 }
 ```
 
-It will bring the same output as the java programme brought.
+It will bring the same output as the java programme brought. If you followed installation {provide a link here} process successfully, then you can compile using command line like **g++ Example.cpp Thread.cpp -lpthread** (here assumed that you saved the given code as *Example.cpp*).
 
 ### Note:
 Here is a new introduced C++ syntactic sugar *implements*. It actually a macro defined in the Thread.h {link it to the Thread.h} like following:
