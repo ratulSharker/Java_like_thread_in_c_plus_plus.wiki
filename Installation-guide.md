@@ -6,8 +6,10 @@ There are different platform where we can run C++ program. Major platforms are d
 ### 2.  Linux.
 ### 3.  Macintosh.
 
-***
+We will describe the installation in two part. First part is about the installation of the "pthread" in your system, the second one is the "Thread" we have made.
 
+***
+## Part 1 (installation of pthread)
 Everything you need is the **g++**, then if you installed **pthread** on your system, then you are good to go. All the platform's installation guide provided following.
 
 ### 1.  Windows:
@@ -119,3 +121,9 @@ _hello 9_<br/>
 _returned to main thread..._<br/>
 
 Thus you are ensured that your linux platform is good to go.
+
+### 2.  Macintosh:
+
+
+***
+## Part 2 (Running the source)
