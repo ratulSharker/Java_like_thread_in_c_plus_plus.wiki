@@ -15,6 +15,8 @@ Welcome to the Java_like_thread_in_c_plus_plus wiki!
     * <code>join()</code>
     * <code>stop()</code>
     * <code>getID()</code> (equivalent of name of each thread in java here a different idea of getting the thread id -- no setID is supported. As the name suggested the ID of each thread is different)
+    * <code>wait()</code> (control a thread object externally (make it wait)).
+    * <code>notify()</code> (wake up a thread object which was waiting).
     * <code>WAIT()</code> (declared in [ControlledSynchronizer](https://github.com/ratulSharker/Java_like_thread_in_c_plus_plus/blob/master/ControlledSynchronizer.h))
     * <code>STOP_WAITED()</code> (declared in [ControlledSynchronizer](https://github.com/ratulSharker/Java_like_thread_in_c_plus_plus/blob/master/ControlledSynchronizer.h)))
 
